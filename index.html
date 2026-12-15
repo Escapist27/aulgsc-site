@@ -208,14 +208,14 @@ footer a:hover{color:#fff}
  .plans{grid-template-columns:minmax(0,1fr)}
  .strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div.i:nth-child(3){border-left:0;padding-left:0}
  .fgrid{grid-template-columns:1fr 1fr}
- .stage{min-height:0;padding-bottom:120px}.stage .w1{position:relative}
+ .stage{min-height:0;padding-bottom:0}.stage .w1{position:relative}
+ .stage .w2{position:relative;right:auto;bottom:auto;width:min(300px,46%);margin:-28% 0 0 auto}
 }
 @media(max-width:600px){
  .bgrid,.ways,.legal,form,.tiers{grid-template-columns:minmax(0,1fr)}
  .tier+.tier{border-left:0;border-top:1px solid var(--line)}
  .strip .wrap{grid-template-columns:minmax(0,1fr)}.strip div.i{border-left:0;padding-left:0;border-top:1px solid var(--line)}.strip div.i:first-child{border-top:0}
  .iptab .hm{display:none}
- .stage .w2{right:0;width:70%}
  .fgrid{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
